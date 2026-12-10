@@ -90,13 +90,13 @@ cd web-ui && npm ci && npm run dev      # Vite proxy /api/v1 tới 4 service
 
 Chỉ có ở profile dev (`SPRING_PROFILES_ACTIVE=dev`). Đăng nhập ở http://localhost:5173/login.
 
-| Email | Vai trò | Được làm |
-|---|---|---|
-| `admin@shopflow.local` | `ADMIN` | Quản lý sản phẩm, tồn kho, đơn hàng (giao hàng), báo cáo, nhật ký, đổi vai trò người dùng |
-| `customer1@shopflow.local` | `CUSTOMER` | Đặt hàng, thanh toán, xem và hủy đơn của mình |
-| `customer2@shopflow.local` | `CUSTOMER` | Như trên; dùng để thử việc không xem được đơn của người khác (404) |
+| Email (tài khoản) | Mật khẩu | Vai trò | Được làm |
+|---|---|---|---|
+| `admin@shopflow.local` | `Sf-d749cf474b70A1` | `ADMIN` | Quản lý sản phẩm, tồn kho, đơn hàng (giao hàng), báo cáo, nhật ký, đổi vai trò người dùng |
+| `customer1@shopflow.local` | `Sf-d749cf474b70A1` | `CUSTOMER` | Đặt hàng, thanh toán, xem và hủy đơn của mình |
+| `customer2@shopflow.local` | `Sf-d749cf474b70A1` | `CUSTOMER` | Như trên; dùng để thử việc không xem được đơn của người khác (404) |
 
-Ba tài khoản dùng chung mật khẩu do bạn đặt ở biến `SHOPFLOW_DEV_SEED_PASSWORD` (tối thiểu 8 ký tự) trong `deploy/.env`. File này không commit, nên mật khẩu không nằm trong repo.
+Mật khẩu chỉ để thử trên máy local, không dùng cho môi trường thật. Nó không nằm sẵn trong database. Sau khi clone, đặt biến `SHOPFLOW_DEV_SEED_PASSWORD` bằng giá trị trên (trong shell hoặc IDE; nếu ghi vào `deploy/.env` thì phải nạp file đó) cùng `SPRING_PROFILES_ACTIVE=dev` trước khi chạy identity lần đầu. Nếu database đã seed bằng mật khẩu khác thì vẫn dùng mật khẩu cũ đó, hoặc tạo lại database.
 
 Xem sản phẩm không cần đăng nhập. Ở môi trường khác dev, `ADMIN` đầu tiên được tạo từ `SHOPFLOW_BOOTSTRAP_ADMIN_EMAIL` và `SHOPFLOW_BOOTSTRAP_ADMIN_PASSWORD`.
 
