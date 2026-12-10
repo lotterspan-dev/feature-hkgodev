@@ -1,0 +1,13 @@
+{
+  "messageId": "01938a6e-7c1a-7d2e-9b11-3f5a2c4d6e70",
+  "type": "ReserveStock",
+  "occurredAt": "2026-12-07T09:15:30.123456Z",
+  "correlationId": "corr-123",
+  "payload": {
+    "orderId": "01938a6e-7b00-7aaa-8bbb-111122223333",
+    "lines": [
+      { "variantId": "01938a6e-7b00-7ccc-9ddd-444455556666", "quantity": 2 }
+    ],
+    "ttlSeconds": 900
+  }
+}

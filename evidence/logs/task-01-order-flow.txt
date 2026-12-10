@@ -1,0 +1,100 @@
+$ POST /orders   (đặt hàng)
+HTTP 202
+{
+  "orderId": "01a260bb-4944-730a-b89e-1772293a7c18",
+  "status": "PENDING"
+}
+
+$ POST /orders   (gửi lại cùng Idempotency-Key, không tạo đơn thứ hai)
+HTTP 202
+{
+  "orderId": "01a260bb-4944-730a-b89e-1772293a7c18",
+  "status": "PENDING"
+}
+
+$ GET /orders/01a260bb-4944-730a-b89e-1772293a7c18   (kho đã giữ hàng)
+HTTP 200
+{
+  "id": "01a260bb-4944-730a-b89e-1772293a7c18",
+  "status": "RESERVED",
+  "subtotalVnd": 300000,
+  "discountVnd": 30000,
+  "totalVnd": 270000,
+  "promoCode": "SALE10",
+  "shippingName": "Khách Thử",
+  "shippingPhone": "0900000000",
+  "shippingAddress": "1 Đường Mẫu, Quận 1",
+  "locale": "vi",
+  "expiresAt": "2026-12-10T16:28:37.347274Z",
+  "cancelReason": null,
+  "createdAt": "2026-12-10T16:13:36.444167Z",
+  "updatedAt": "2026-12-10T16:13:37.808353Z",
+  "items": [
+    {
+      "variantId": "01938000-0000-7000-8003-000000000015",
+      "sku": "SF-005-S",
+      "productName": "Quần mẫu 005",
+      "quantity": 2,
+      "unitPriceVnd": 150000,
+      "lineTotalVnd": 300000
+    }
+  ]
+}
+
+$ POST /orders/01a260bb-4944-730a-b89e-1772293a7c18/pay   (thanh toán)
+HTTP 200
+{
+  "id": "01a260bb-4944-730a-b89e-1772293a7c18",
+  "status": "PAID",
+  "subtotalVnd": 300000,
+  "discountVnd": 30000,
+  "totalVnd": 270000,
+  "promoCode": "SALE10",
+  "shippingName": "Khách Thử",
+  "shippingPhone": "0900000000",
+  "shippingAddress": "1 Đường Mẫu, Quận 1",
+  "locale": "vi",
+  "expiresAt": "2026-12-10T16:28:37.347274Z",
+  "cancelReason": null,
+  "createdAt": "2026-12-10T16:13:36.444167Z",
+  "updatedAt": "2026-12-10T16:13:38.663866600Z",
+  "items": [
+    {
+      "variantId": "01938000-0000-7000-8003-000000000015",
+      "sku": "SF-005-S",
+      "productName": "Quần mẫu 005",
+      "quantity": 2,
+      "unitPriceVnd": 150000,
+      "lineTotalVnd": 300000
+    }
+  ]
+}
+
+$ GET /orders/01a260bb-4944-730a-b89e-1772293a7c18   (sau thanh toán)
+HTTP 200
+{
+  "id": "01a260bb-4944-730a-b89e-1772293a7c18",
+  "status": "PAID",
+  "subtotalVnd": 300000,
+  "discountVnd": 30000,
+  "totalVnd": 270000,
+  "promoCode": "SALE10",
+  "shippingName": "Khách Thử",
+  "shippingPhone": "0900000000",
+  "shippingAddress": "1 Đường Mẫu, Quận 1",
+  "locale": "vi",
+  "expiresAt": "2026-12-10T16:28:37.347274Z",
+  "cancelReason": null,
+  "createdAt": "2026-12-10T16:13:36.444167Z",
+  "updatedAt": "2026-12-10T16:13:38.663866Z",
+  "items": [
+    {
+      "variantId": "01938000-0000-7000-8003-000000000015",
+      "sku": "SF-005-S",
+      "productName": "Quần mẫu 005",
+      "quantity": 2,
+      "unitPriceVnd": 150000,
+      "lineTotalVnd": 300000
+    }
+  ]
+}

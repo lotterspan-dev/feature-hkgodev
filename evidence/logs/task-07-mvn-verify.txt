@@ -1,0 +1,21 @@
+$ mvn clean verify
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Reactor Summary for ShopFlow 0.1.0-SNAPSHOT:
+[INFO] ShopFlow ........................................... SUCCESS [  0.924 s]
+[INFO] shop-contracts ..................................... SUCCESS [  5.544 s]
+[INFO] shop-common ........................................ SUCCESS [  5.259 s]
+[INFO] identity-service ................................... SUCCESS [ 23.062 s]
+[INFO] catalog-service .................................... SUCCESS [ 20.951 s]
+[INFO] inventory-service .................................. SUCCESS [ 50.274 s]
+[INFO] order-service ...................................... SUCCESS [ 39.206 s]
+[INFO] BUILD SUCCESS
+[INFO] Total time:  02:25 min

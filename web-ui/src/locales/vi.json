@@ -1,0 +1,303 @@
+{
+  "app": {
+    "title": "ShopFlow",
+    "skip": "Bỏ qua tới nội dung chính",
+    "tagline": "Thời trang cho mỗi ngày"
+  },
+  "lang": {
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "nav": {
+    "label": "Điều hướng chính",
+    "products": "Sản phẩm",
+    "cart": "Giỏ hàng",
+    "orders": "Đơn của tôi",
+    "adminProducts": "QL sản phẩm",
+    "adminInventory": "Tồn kho",
+    "adminOrders": "QL đơn hàng",
+    "adminReports": "Báo cáo",
+    "adminAudit": "Nhật ký",
+    "language": "Ngôn ngữ",
+    "login": "Đăng nhập",
+    "logout": "Đăng xuất"
+  },
+  "common": {
+    "loading": "Đang tải",
+    "empty": "Không có dữ liệu.",
+    "sending": "Đang gửi…",
+    "correlationId": "Mã tra cứu",
+    "pagination": "Phân trang",
+    "prev": "Trang trước",
+    "next": "Trang sau",
+    "page": "Trang {{page}}",
+    "pageOf": "Trang {{page}} / {{pages}}",
+    "total": "{{count}} mục"
+  },
+  "error": {
+    "NETWORK_ERROR": "Không kết nối được máy chủ. Vui lòng thử lại.",
+    "FORBIDDEN": "Bạn không đủ quyền thực hiện thao tác này.",
+    "UNKNOWN": "Đã có lỗi xảy ra.",
+    "VALIDATION_FAILED": "Dữ liệu không hợp lệ.",
+    "UNAUTHENTICATED": "Vui lòng đăng nhập.",
+    "ACCESS_DENIED": "Bạn không đủ quyền thực hiện thao tác này.",
+    "NOT_FOUND": "Không tìm thấy.",
+    "EMAIL_ALREADY_EXISTS": "Email đã được đăng ký.",
+    "ILLEGAL_STATE_TRANSITION": "Không thể thực hiện ở trạng thái hiện tại.",
+    "RESERVATION_EXPIRED": "Đơn đã quá hạn thanh toán.",
+    "VERSION_CONFLICT": "Dữ liệu đã bị người khác thay đổi.",
+    "PAYMENT_DECLINED": "Thanh toán bị từ chối.",
+    "PAYMENT_ATTEMPTS_EXCEEDED": "Đã quá số lần thanh toán cho phép.",
+    "PROMO_INVALID": "Mã khuyến mãi không hợp lệ.",
+    "VARIANT_INACTIVE": "Có sản phẩm đã ngừng bán.",
+    "IDEMPOTENCY_KEY_CONFLICT": "Yêu cầu trùng khóa nhưng khác nội dung.",
+    "DEPENDENCY_UNAVAILABLE": "Dịch vụ tạm thời không sẵn sàng.",
+    "INTERNAL_ERROR": "Lỗi hệ thống.",
+    "PRODUCT_NOT_ACTIVATABLE": "Sản phẩm cần ít nhất một biến thể đang bán.",
+    "DUPLICATE_RESOURCE": "Dữ liệu đã tồn tại.",
+    "LAST_ADMIN": "Không thể bỏ quyền của quản trị viên cuối cùng."
+  },
+  "product": {
+    "title": "Sản phẩm",
+    "category": "Danh mục",
+    "allCategories": "Tất cả danh mục",
+    "empty": "Chưa có sản phẩm nào.",
+    "priceFrom": "Từ {{price}}",
+    "outOfStock": "Hết hàng",
+    "inStock": "Còn hàng",
+    "back": "Danh sách sản phẩm",
+    "variant": "Phân loại",
+    "price": "Giá",
+    "available": "Còn lại",
+    "addToCart": "Thêm vào giỏ",
+    "added": "Đã thêm vào giỏ",
+    "stockHint": "Số lượng còn lại chỉ để tham khảo; hàng chỉ được giữ khi đặt đơn thành công.",
+    "photoAlt": "Ảnh sản phẩm {{name}}",
+    "noPhoto": "Chưa có ảnh",
+    "sizes": "Chọn phân loại",
+    "items": "{{count}} sản phẩm",
+    "lowStock": "Chỉ còn {{count}}",
+    "related": "Có thể bạn cũng thích",
+    "assure": {
+      "hold": "Hàng được giữ cho bạn khi đặt đơn thành công",
+      "live": "Số lượng còn lại cập nhật theo thời gian thực",
+      "pay": "Theo dõi trạng thái đơn ngay sau khi đặt"
+    },
+    "search": "Tìm sản phẩm theo tên…",
+    "searchLabel": "Tìm kiếm sản phẩm",
+    "searchBtn": "Tìm",
+    "clear": "Xóa tìm kiếm",
+    "resultsFor": "{{count}} kết quả cho “{{q}}”",
+    "noResults": "Không tìm thấy sản phẩm nào cho “{{q}}”.",
+    "pickAll": "Vui lòng chọn đủ phân loại",
+    "attr": {
+      "size": "Kích cỡ",
+      "color": "Màu sắc"
+    }
+  },
+  "cart": {
+    "title": "Giỏ hàng",
+    "empty": "Giỏ hàng trống.",
+    "browse": "Xem sản phẩm",
+    "product": "Sản phẩm",
+    "quantity": "Số lượng",
+    "lineTotal": "Thành tiền",
+    "remove": "Xóa",
+    "estimatedTotal": "Tạm tính",
+    "priceHint": "Giá chính thức được chốt khi tạo đơn.",
+    "loginToOrder": "Đăng nhập để đặt hàng.",
+    "shipping": "Thông tin nhận hàng",
+    "shippingName": "Người nhận",
+    "shippingPhone": "Số điện thoại",
+    "shippingAddress": "Địa chỉ",
+    "promoCode": "Mã khuyến mãi",
+    "placeOrder": "Đặt hàng",
+    "removedInactive": "Đã gỡ khỏi giỏ vì ngừng bán: {{names}}",
+    "emptyTitle": "Giỏ hàng của bạn đang trống",
+    "emptyHint": "Hãy chọn vài sản phẩm bạn thích, giỏ hàng sẽ được lưu lại trên thiết bị này.",
+    "pick": "Gợi ý cho bạn"
+  },
+  "auth": {
+    "loginTitle": "Đăng nhập",
+    "registerTitle": "Đăng ký",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "fullName": "Họ tên",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "noAccount": "Chưa có tài khoản?",
+    "haveAccount": "Đã có tài khoản?",
+    "passwordHint": "8–72 ký tự.",
+    "expired": "Phiên đăng nhập đã hết hạn, vui lòng đăng nhập lại."
+  },
+  "order": {
+    "historyTitle": "Đơn của tôi",
+    "detailTitle": "Chi tiết đơn hàng",
+    "none": "Chưa có đơn hàng nào.",
+    "createdAt": "Ngày đặt",
+    "items": "Sản phẩm",
+    "total": "Tổng cộng",
+    "subtotal": "Tạm tính",
+    "discount": "Giảm giá",
+    "statusLabel": "Trạng thái",
+    "locale": "Ngôn ngữ đơn",
+    "pay": "Thanh toán {{total}}",
+    "cancel": "Hủy đơn",
+    "confirmCancel": "Bạn chắc chắn muốn hủy đơn này?",
+    "pendingHint": "Đang giữ hàng cho đơn của bạn…",
+    "reservedHint": "Hàng đã được giữ. Vui lòng thanh toán trước {{time}}.",
+    "status": {
+      "PENDING": "Đang xử lý",
+      "RESERVED": "Chờ thanh toán",
+      "PAID": "Đã thanh toán",
+      "SHIPPED": "Đã giao",
+      "CANCELLED": "Đã hủy"
+    },
+    "cancelReason": {
+      "OUT_OF_STOCK": "Đơn bị hủy vì hết hàng.",
+      "RESERVATION_EXPIRED": "Đơn bị hủy vì quá hạn thanh toán.",
+      "CUSTOMER_CANCELLED": "Bạn đã hủy đơn này.",
+      "ADMIN_CANCELLED": "Đơn đã bị cửa hàng hủy.",
+      "COMMIT_FAILED": "Đơn bị hủy và đã hoàn tiền vì không xác nhận được hàng."
+    }
+  },
+  "admin": {
+    "common": {
+      "state": "Trạng thái",
+      "active": "Đang bán",
+      "hidden": "Đã ẩn",
+      "hide": "Ẩn",
+      "show": "Hiện",
+      "save": "Lưu",
+      "saved": "Đã lưu.",
+      "create": "Tạo",
+      "details": "Chi tiết",
+      "close": "Đóng"
+    },
+    "products": {
+      "title": "Quản lý sản phẩm",
+      "new": "Sản phẩm mới",
+      "name": "Tên",
+      "description": "Mô tả",
+      "pick": "Chọn một sản phẩm để sửa.",
+      "languages": "Ngôn ngữ nội dung",
+      "imageUrl": "Ảnh sản phẩm (URL)",
+      "tabInfo": "Thông tin",
+      "tabVariants": "Biến thể ({{count}})"
+    },
+    "categories": {
+      "new": "Thêm danh mục",
+      "name": "Tên danh mục"
+    },
+    "variants": {
+      "attributes": "Thuộc tính",
+      "attributesHint": "Thuộc tính (khóa=giá trị, cách nhau dấu phẩy)",
+      "priceVnd": "Giá (VND)",
+      "add": "Thêm biến thể",
+      "imageUrl": "Ảnh theo màu (tùy chọn)",
+      "count": "{{count}} biến thể",
+      "savePrices": "Lưu {{count}} giá đã đổi",
+      "discard": "Hoàn tác"
+    },
+    "inventory": {
+      "title": "Tồn kho",
+      "noVariants": "Sản phẩm chưa có biến thể.",
+      "onHand": "Trong kho",
+      "reserved": "Đang giữ",
+      "available": "Có thể bán",
+      "version": "Phiên bản",
+      "never": "Chưa nhập kho lần nào.",
+      "receiptQty": "Số lượng nhập",
+      "receive": "Nhập kho",
+      "newOnHand": "Số trong kho mới",
+      "reason": "Lý do",
+      "adjust": "Điều chỉnh",
+      "received": "Đã nhập kho.",
+      "adjusted": "Đã điều chỉnh.",
+      "conflict": "Số tồn vừa bị thay đổi. Đã tải lại số mới, vui lòng kiểm tra rồi điều chỉnh lại.",
+      "pick": "Chọn một sản phẩm để xem tồn kho.",
+      "update": "Cập nhật",
+      "close": "Đóng"
+    },
+    "orders": {
+      "title": "Quản lý đơn hàng",
+      "allStatuses": "Tất cả trạng thái",
+      "ship": "Giao hàng",
+      "cancelReason": "Lý do hủy (bắt buộc)"
+    },
+    "reports": {
+      "title": "Báo cáo doanh thu",
+      "from": "Từ",
+      "to": "Đến",
+      "view": "Xem",
+      "empty": "Không có doanh thu trong khoảng này.",
+      "date": "Ngày",
+      "units": "Số lượng",
+      "revenue": "Doanh thu",
+      "total": "Tổng",
+      "jobDate": "Ngày cần tính lại",
+      "rerun": "Chạy lại báo cáo",
+      "jobStatus": "Kết quả: {{status}}"
+    },
+    "audit": {
+      "title": "Nhật ký thao tác",
+      "source": "Nguồn",
+      "action": "Hành động",
+      "actor": "Người thực hiện (ID)",
+      "resource": "Đối tượng",
+      "time": "Thời gian",
+      "filter": "Lọc",
+      "empty": "Không có bản ghi.",
+      "system": "Hệ thống",
+      "rangeHint": "Mặc định 7 ngày gần nhất, tối đa 90 ngày.",
+      "sources": {
+        "identity": "Tài khoản",
+        "catalog": "Sản phẩm",
+        "inventory": "Tồn kho",
+        "order": "Đơn hàng"
+      }
+    }
+  },
+  "home": {
+    "eyebrow": "Bộ sưu tập mới",
+    "headline": "Mặc đẹp, chọn nhanh, giao tận nhà",
+    "sub": "Áo, quần, giày chọn lọc. Tồn kho cập nhật theo thời gian thực, đặt hàng không lo hết hàng giữa chừng.",
+    "cta": "Khám phá ngay",
+    "shopNow": "Xem ngay",
+    "byCategory": "Mua sắm theo danh mục",
+    "benefit": {
+      "stock": {
+        "title": "Tồn kho thời gian thực",
+        "text": "Số lượng còn lại cập nhật tức thì"
+      },
+      "hold": {
+        "title": "Giữ hàng khi đặt đơn",
+        "text": "Đặt thành công là hàng được giữ cho bạn"
+      },
+      "pay": {
+        "title": "Thanh toán nhanh gọn",
+        "text": "Đặt hàng một bước, theo dõi trạng thái ngay"
+      },
+      "lang": {
+        "title": "Tiếng Việt và English",
+        "text": "Chuyển ngôn ngữ bất cứ lúc nào"
+      }
+    }
+  },
+  "footer": {
+    "shop": "Mua sắm",
+    "account": "Tài khoản"
+  },
+  "color": {
+    "red": "Đỏ",
+    "blue": "Xanh",
+    "black": "Đen",
+    "white": "Trắng",
+    "brown": "Nâu",
+    "beige": "Be",
+    "gray": "Xám",
+    "pink": "Hồng",
+    "yellow": "Vàng",
+    "green": "Xanh lá"
+  }
+}

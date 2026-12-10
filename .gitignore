@@ -1,0 +1,21 @@
+# Bí mật — không bao giờ commit (Detail Design 9.4, 14.3)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Cấu hình DB máy cá nhân (mật khẩu local)
+application-local.yml
+
+# Build
+target/
+web-ui/node_modules/
+web-ui/dist/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+

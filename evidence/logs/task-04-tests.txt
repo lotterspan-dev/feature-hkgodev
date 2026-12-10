@@ -1,0 +1,15 @@
+com.shopflow.order.application.CheckoutIT  tests=9 failures=0 errors=0 skipped=0  (order-service\target\failsafe-reports\TEST-com.shopflow.order.application.CheckoutIT.xml)
+  PASS  inactiveOrMissingVariantIs422AndCatalogDownIs503  1.707s
+  PASS  fr06PriceSnapshotAndPendingWithReserveStockOutbox  0.152s
+  PASS  br13SameKeySameBodyReturnsSameOrderDifferentBodyIs422  0.08s
+  PASS  fr15CheckoutAuditedOnceThroughProxyAndAuditApiIsAdminOnly  0.096s
+  PASS  otherCustomersOrderIs404  0.091s
+  PASS  listingFiftyOrdersRunsTwoStatements  0.682s
+  PASS  fr14DailySalesRerunDoesNotDoubleAndExcludesCancelledAfterPayment(ReportService)  0.397s
+  PASS  rollbackLeavesNoHistoryOrOutbox  0.025s
+  PASS  br21NameSnapshotFollowsOrderLocale  0.079s
+
+com.shopflow.catalog.api.CatalogIT  tests=3 failures=0 errors=0 skipped=0  (catalog-service\target\failsafe-reports\TEST-com.shopflow.catalog.api.CatalogIT.xml)
+  PASS  adminBuildsProductAndOrderContractReturnsLocalizedSnapshot  1.78s
+  PASS  stockProjectionIgnoresOlderVersionsAndRedeliveries  0.044s
+  PASS  writesNeedAdminAndValidationIsProblemJson  0.067s

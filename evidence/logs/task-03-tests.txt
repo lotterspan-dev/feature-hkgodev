@@ -1,0 +1,17 @@
+com.shopflow.identity.application.IdentityIT  tests=3 failures=0 errors=0 skipped=0  (identity-service\target\failsafe-reports\TEST-com.shopflow.identity.application.IdentityIT.xml)
+  PASS  fr17BootstrapOnceAndLastAdminCannotDropOwnRole  1.097s
+  PASS  fr01RegisterLoginMeAndSameErrorForWrongEmailOrPassword  0.444s
+  PASS  foreignSignedTokenIsRejected  0.234s
+
+com.shopflow.inventory.api.StockAdminControllerTest  tests=11 failures=0 errors=0 skipped=0  (inventory-service\target\surefire-reports\TEST-com.shopflow.inventory.api.StockAdminControllerTest.xml)
+  PASS  receiptQuantityOutsideOneTo100000IsRejected  0.594s
+  PASS  adjustmentNeedsReasonAndNonNegativeOnHandAndVersion  0.08s
+  PASS  versionConflictIs409  0.105s
+  PASS  receiptReturnsNewLevels  0.052s
+  PASS  validationMessagesFollowAcceptLanguage  0.054s
+  PASS  unexpectedErrorsHideDetails  0.05s
+  PASS  businessRuleViolationCarriesFieldErrors  0.021s
+  PASS  unknownItemIs404AndBadUuidIs400  0.028s
+  PASS  receiptBoundariesAreAccepted  0.029s
+  PASS  lowercaseSkuIsRejected  0.018s
+  PASS  malformedJsonAndWrongMethodKeepTheirStatusAndHaveACode  0.033s

@@ -1,0 +1,38 @@
+com.shopflow.order.domain.pricing.DiscountTest  tests=4 failures=0 errors=0 skipped=0  (order-service\target\surefire-reports\TEST-com.shopflow.order.domain.pricing.DiscountTest.xml)
+  PASS  newPolicyTypeWithoutTouchingPricingService  0.007s
+  PASS  fr12Bulk5DiscountsOnlyQualifyingLine  0.003s
+  PASS  unknownExpiredOrInactiveCodeIsPromoInvalid  0.003s
+  PASS  discountNeverExceedsSubtotal  0.002s
+
+com.shopflow.order.domain.OrderDomainTest  tests=31 failures=0 errors=0 skipped=0  (order-service\target\surefire-reports\TEST-com.shopflow.order.domain.OrderDomainTest.xml)
+  PASS  moneyNeverNegative  0.101s
+  PASS  gatewayContractDeclinesAboveLimit(PaymentGateway)[1]  0.074s
+  PASS  gatewayContractDeclinesAboveLimit(PaymentGateway)[2]  0.017s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[1]  0.011s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[2]  0.004s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[3]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[4]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[5]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[6]  0.003s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[7]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[8]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[9]  0.001s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[10]  0.001s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[11]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[12]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[13]  0.001s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[14]  0.003s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[15]  0.003s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[16]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[17]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[18]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[19]  0.004s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[20]  0.001s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[21]  0.002s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[22]  0.001s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[23]  0.001s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[24]  0.001s
+  PASS  onlySixTransitionsAreLegal(OrderStatus, OrderStatus)[25]  0.002s
+  PASS  br01LinesQuantitiesAndDuplicates  0.009s
+  PASS  placeComputesTotalsAndCapsDiscount  0.004s
+  PASS  paymentOnlyWhileReservedAndBeforeExpiry  0.005s

@@ -1,0 +1,8 @@
+$ GET /stock/stream   (mở trước khi đặt hàng, không tải lại)
+$ POST /orders  1 x variant ...0015 -> HTTP 202, orderId 01a260bc-a246-7337-a940-d44d4f4eac4c
+
+:heartbeat
+
+event:stock
+data: {"variantId":"01938000-0000-7000-8003-000000000015","available":38}
+

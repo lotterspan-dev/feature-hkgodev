@@ -1,0 +1,28 @@
+$ POST /admin/jobs/daily-sales?date=2026-12-10   (chạy dailySalesJob)
+HTTP 200
+{
+  "status": "COMPLETED"
+}
+
+$ POST /admin/jobs/daily-sales?date=2026-12-10   (chạy lại cùng ngày, số không nhân đôi)
+HTTP 200
+{
+  "status": "COMPLETED"
+}
+
+$ GET /admin/reports/daily-sales?from=2026-12-10&to=2026-12-10   (kết quả gộp)
+HTTP 200
+[
+  {
+    "salesDate": "2026-12-10",
+    "sku": "SF-001-L",
+    "units": 1,
+    "revenueVnd": 120000
+  },
+  {
+    "salesDate": "2026-12-10",
+    "sku": "SF-005-S",
+    "units": 2,
+    "revenueVnd": 300000
+  }
+]

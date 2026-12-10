@@ -1,0 +1,27 @@
+com.shopflow.order.application.SagaIT  tests=6 failures=0 errors=0 skipped=0  (order-service\target\failsafe-reports\TEST-com.shopflow.order.application.SagaIT.xml)
+  PASS  expiryReleaseCancelsReservedButNotPaid  1.889s
+  PASS  outOfStockCancelsWithoutRelease  0.138s
+  PASS  fr09CancelPaidRefundsAndReleasesFr11ShipOnlyFromPaid  0.446s
+  PASS  fr08DeclinedKeepsReservedSixthAttemptIs422ThenSmallerOrderPays  0.441s
+  PASS  commitFailedRefundsAndCancels  0.244s
+  PASS  reservedOnceEvenWhenEventIsDeliveredTwice  0.12s
+
+com.shopflow.catalog.ArchitectureTest  tests=3 failures=0 errors=0 skipped=0  (catalog-service\target\surefire-reports\TEST-com.shopflow.catalog.ArchitectureTest.xml)
+  PASS  apiDoesNotReachPersistenceDirectly  0.164s
+  PASS  layersHaveNoCycles  0.143s
+  PASS  domainDoesNotDependOnFrameworks  0.002s
+
+com.shopflow.identity.ArchitectureTest  tests=3 failures=0 errors=0 skipped=0  (identity-service\target\surefire-reports\TEST-com.shopflow.identity.ArchitectureTest.xml)
+  PASS  apiDoesNotReachPersistenceDirectly  0.093s
+  PASS  layersHaveNoCycles  0.141s
+  PASS  domainDoesNotDependOnFrameworks  0.003s
+
+com.shopflow.inventory.ArchitectureTest  tests=3 failures=0 errors=0 skipped=0  (inventory-service\target\surefire-reports\TEST-com.shopflow.inventory.ArchitectureTest.xml)
+  PASS  apiDoesNotReachPersistenceDirectly  0.112s
+  PASS  layersHaveNoCycles  0.17s
+  PASS  domainDoesNotDependOnFrameworks  0.005s
+
+com.shopflow.order.ArchitectureTest  tests=3 failures=0 errors=0 skipped=0  (order-service\target\surefire-reports\TEST-com.shopflow.order.ArchitectureTest.xml)
+  PASS  apiDoesNotReachPersistenceDirectly  0.129s
+  PASS  layersHaveNoCycles  0.184s
+  PASS  domainDoesNotDependOnFrameworks  0.004s

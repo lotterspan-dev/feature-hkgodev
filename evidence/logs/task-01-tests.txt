@@ -1,0 +1,49 @@
+com.shopflow.inventory.application.ReservationServiceIT  tests=10 failures=0 errors=0 skipped=0  (inventory-service\target\failsafe-reports\TEST-com.shopflow.inventory.application.ReservationServiceIT.xml)
+  PASS  sameOrderTwiceDoesNotReserveMore  0.026s
+  PASS  concurrentDuplicatesOfOneOrderReserveOnce  0.087s
+  PASS  concurrentOrdersNeverOversell  0.122s
+  PASS  successReservesEveryLineWithTtlFromInjectedClock  0.025s
+  PASS  fr07OneShortLineLeavesEverythingUntouched  0.016s
+  PASS  unknownVariantIsAShortageWithNothingAvailable  0.013s
+  PASS  oppositeLineOrderDoesNotDeadlock  0.262s
+  PASS  ttlFromTheCommandOverridesTheDefault  0.014s
+  PASS  reportsEveryShortLine  0.014s
+  PASS  shortageOnTheLastLockedLineAlsoRollsBackEarlierLines  0.014s
+
+com.shopflow.inventory.application.ReservationLifecycleIT  tests=32 failures=0 errors=0 skipped=0  (inventory-service\target\failsafe-reports\TEST-com.shopflow.inventory.application.ReservationLifecycleIT.xml)
+  PASS  commitRacingExpiryHasExactlyOneWinner()[1]  0.153s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[2]  0.072s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[3]  0.067s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[4]  0.053s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[5]  0.044s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[6]  0.044s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[7]  0.043s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[8]  0.04s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[9]  0.04s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[10]  0.043s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[11]  0.033s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[12]  0.035s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[13]  0.036s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[14]  0.03s
+  PASS  commitRacingExpiryHasExactlyOneWinner()[15]  0.027s
+  PASS  commitAfterReleaseReportsAlreadyReleased  0.037s
+  PASS  commitTwiceDoesNotTakeStockTwice  0.033s
+  PASS  releaseOfCommittedRestoresOnHandOnce  0.052s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[1]  0.033s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[2]  0.037s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[3]  0.027s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[4]  0.031s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[5]  0.028s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[6]  0.03s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[7]  0.029s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[8]  0.029s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[9]  0.027s
+  PASS  commitRacingCancellationAlwaysEndsWithStockBack()[10]  0.033s
+  PASS  commitTakesStockOutOfBothOnHandAndReserved  0.025s
+  PASS  expiryDoesNotUndoACommit  0.026s
+  PASS  unknownOrderIsNotFound  0.009s
+  PASS  releaseOfActiveFreesReservedOnly  0.022s
+
+com.shopflow.inventory.messaging.InventoryMessagingIT  tests=2 failures=0 errors=0 skipped=0  (inventory-service\target\failsafe-reports\TEST-com.shopflow.inventory.messaging.InventoryMessagingIT.xml)
+  PASS  duplicatesAreProcessedOnceAndResultsArePublished  1.886s
+  PASS  brokenMessageGoesToDeadLetterTopic  0.699s

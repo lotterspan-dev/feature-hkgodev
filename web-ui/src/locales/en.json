@@ -1,0 +1,303 @@
+{
+  "app": {
+    "title": "ShopFlow",
+    "skip": "Skip to main content",
+    "tagline": "Fashion for every day"
+  },
+  "lang": {
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "products": "Products",
+    "cart": "Cart",
+    "orders": "My orders",
+    "adminProducts": "Manage products",
+    "adminInventory": "Inventory",
+    "adminOrders": "Manage orders",
+    "adminReports": "Reports",
+    "adminAudit": "Audit log",
+    "language": "Language",
+    "login": "Sign in",
+    "logout": "Sign out"
+  },
+  "common": {
+    "loading": "Loading",
+    "empty": "No data.",
+    "sending": "Sending…",
+    "correlationId": "Reference",
+    "pagination": "Pagination",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {{page}}",
+    "pageOf": "Page {{page}} of {{pages}}",
+    "total": "{{count}} items"
+  },
+  "error": {
+    "NETWORK_ERROR": "Cannot reach the server. Please try again.",
+    "FORBIDDEN": "You do not have permission to do this.",
+    "UNKNOWN": "Something went wrong.",
+    "VALIDATION_FAILED": "Invalid data.",
+    "UNAUTHENTICATED": "Please sign in.",
+    "ACCESS_DENIED": "You do not have permission to do this.",
+    "NOT_FOUND": "Not found.",
+    "EMAIL_ALREADY_EXISTS": "This email is already registered.",
+    "ILLEGAL_STATE_TRANSITION": "Not allowed in the current state.",
+    "RESERVATION_EXPIRED": "The payment window for this order has expired.",
+    "VERSION_CONFLICT": "Someone else changed this data.",
+    "PAYMENT_DECLINED": "Payment declined.",
+    "PAYMENT_ATTEMPTS_EXCEEDED": "Too many payment attempts.",
+    "PROMO_INVALID": "Invalid promo code.",
+    "VARIANT_INACTIVE": "Some items are no longer sold.",
+    "IDEMPOTENCY_KEY_CONFLICT": "Duplicate request key with different content.",
+    "DEPENDENCY_UNAVAILABLE": "A service is temporarily unavailable.",
+    "INTERNAL_ERROR": "System error.",
+    "PRODUCT_NOT_ACTIVATABLE": "The product needs at least one active variant.",
+    "DUPLICATE_RESOURCE": "This already exists.",
+    "LAST_ADMIN": "Cannot remove the last administrator."
+  },
+  "product": {
+    "title": "Products",
+    "category": "Category",
+    "allCategories": "All categories",
+    "empty": "No products yet.",
+    "priceFrom": "From {{price}}",
+    "outOfStock": "Out of stock",
+    "inStock": "In stock",
+    "back": "All products",
+    "variant": "Option",
+    "price": "Price",
+    "available": "Available",
+    "addToCart": "Add to cart",
+    "added": "Added to cart",
+    "stockHint": "Stock figures are indicative; items are only held once an order is placed.",
+    "photoAlt": "Photo of {{name}}",
+    "noPhoto": "No photo",
+    "sizes": "Choose a variant",
+    "items": "{{count}} items",
+    "lowStock": "Only {{count}} left",
+    "related": "You may also like",
+    "assure": {
+      "hold": "Items are held for you once your order is placed",
+      "live": "Remaining quantities update in real time",
+      "pay": "Track your order status right after checkout"
+    },
+    "search": "Search products by name…",
+    "searchLabel": "Search products",
+    "searchBtn": "Search",
+    "clear": "Clear search",
+    "resultsFor": "{{count}} results for “{{q}}”",
+    "noResults": "No products found for “{{q}}”.",
+    "pickAll": "Please choose every option",
+    "attr": {
+      "size": "Size",
+      "color": "Color"
+    }
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty.",
+    "browse": "Browse products",
+    "product": "Product",
+    "quantity": "Quantity",
+    "lineTotal": "Line total",
+    "remove": "Remove",
+    "estimatedTotal": "Estimated total",
+    "priceHint": "Final prices are fixed when the order is created.",
+    "loginToOrder": "Sign in to place an order.",
+    "shipping": "Shipping details",
+    "shippingName": "Recipient",
+    "shippingPhone": "Phone",
+    "shippingAddress": "Address",
+    "promoCode": "Promo code",
+    "placeOrder": "Place order",
+    "removedInactive": "Removed from cart (no longer sold): {{names}}",
+    "emptyTitle": "Your cart is empty",
+    "emptyHint": "Pick a few things you like; your cart is kept on this device.",
+    "pick": "Picked for you"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "login": "Sign in",
+    "register": "Create account",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "passwordHint": "8–72 characters.",
+    "expired": "Your session has expired, please sign in again."
+  },
+  "order": {
+    "historyTitle": "My orders",
+    "detailTitle": "Order details",
+    "none": "No orders yet.",
+    "createdAt": "Placed",
+    "items": "Items",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "statusLabel": "Status",
+    "locale": "Order language",
+    "pay": "Pay {{total}}",
+    "cancel": "Cancel order",
+    "confirmCancel": "Are you sure you want to cancel this order?",
+    "pendingHint": "Reserving items for your order…",
+    "reservedHint": "Items are reserved. Please pay before {{time}}.",
+    "status": {
+      "PENDING": "Processing",
+      "RESERVED": "Awaiting payment",
+      "PAID": "Paid",
+      "SHIPPED": "Shipped",
+      "CANCELLED": "Cancelled"
+    },
+    "cancelReason": {
+      "OUT_OF_STOCK": "Cancelled: out of stock.",
+      "RESERVATION_EXPIRED": "Cancelled: payment window expired.",
+      "CUSTOMER_CANCELLED": "You cancelled this order.",
+      "ADMIN_CANCELLED": "The shop cancelled this order.",
+      "COMMIT_FAILED": "Cancelled and refunded: items could not be confirmed."
+    }
+  },
+  "admin": {
+    "common": {
+      "state": "Status",
+      "active": "Active",
+      "hidden": "Hidden",
+      "hide": "Hide",
+      "show": "Show",
+      "save": "Save",
+      "saved": "Saved.",
+      "create": "Create",
+      "details": "Details",
+      "close": "Close"
+    },
+    "products": {
+      "title": "Manage products",
+      "new": "New product",
+      "name": "Name",
+      "description": "Description",
+      "pick": "Select a product to edit.",
+      "languages": "Content language",
+      "imageUrl": "Product image (URL)",
+      "tabInfo": "Details",
+      "tabVariants": "Variants ({{count}})"
+    },
+    "categories": {
+      "new": "Add category",
+      "name": "Category name"
+    },
+    "variants": {
+      "attributes": "Attributes",
+      "attributesHint": "Attributes (key=value, comma separated)",
+      "priceVnd": "Price (VND)",
+      "add": "Add variant",
+      "imageUrl": "Color image (optional)",
+      "count": "{{count}} variants",
+      "savePrices": "Save {{count}} price changes",
+      "discard": "Discard"
+    },
+    "inventory": {
+      "title": "Inventory",
+      "noVariants": "This product has no variants.",
+      "onHand": "On hand",
+      "reserved": "Reserved",
+      "available": "Available",
+      "version": "Version",
+      "never": "Never received.",
+      "receiptQty": "Quantity received",
+      "receive": "Receive stock",
+      "newOnHand": "New on-hand",
+      "reason": "Reason",
+      "adjust": "Adjust",
+      "received": "Stock received.",
+      "adjusted": "Stock adjusted.",
+      "conflict": "Stock was just changed. The latest figures are loaded; please review and adjust again.",
+      "pick": "Choose a product to see its stock.",
+      "update": "Update",
+      "close": "Close"
+    },
+    "orders": {
+      "title": "Manage orders",
+      "allStatuses": "All statuses",
+      "ship": "Ship",
+      "cancelReason": "Cancel reason (required)"
+    },
+    "reports": {
+      "title": "Sales report",
+      "from": "From",
+      "to": "To",
+      "view": "View",
+      "empty": "No sales in this range.",
+      "date": "Date",
+      "units": "Units",
+      "revenue": "Revenue",
+      "total": "Total",
+      "jobDate": "Date to recompute",
+      "rerun": "Re-run report",
+      "jobStatus": "Result: {{status}}"
+    },
+    "audit": {
+      "title": "Audit log",
+      "source": "Source",
+      "action": "Action",
+      "actor": "Actor (ID)",
+      "resource": "Resource",
+      "time": "Time",
+      "filter": "Filter",
+      "empty": "No entries.",
+      "system": "System",
+      "rangeHint": "Defaults to the last 7 days, up to 90 days.",
+      "sources": {
+        "identity": "Accounts",
+        "catalog": "Catalog",
+        "inventory": "Inventory",
+        "order": "Orders"
+      }
+    }
+  },
+  "home": {
+    "eyebrow": "New collection",
+    "headline": "Dress well, shop fast, delivered home",
+    "sub": "Curated shirts, pants and shoes. Stock updates in real time, so you never lose an order to a sell-out.",
+    "cta": "Explore now",
+    "shopNow": "Shop now",
+    "byCategory": "Shop by category",
+    "benefit": {
+      "stock": {
+        "title": "Real-time stock",
+        "text": "Remaining quantities update instantly"
+      },
+      "hold": {
+        "title": "Stock held at checkout",
+        "text": "Once your order is placed, your items are held"
+      },
+      "pay": {
+        "title": "Fast checkout",
+        "text": "One-step ordering, live order status"
+      },
+      "lang": {
+        "title": "Vietnamese and English",
+        "text": "Switch language at any time"
+      }
+    }
+  },
+  "footer": {
+    "shop": "Shop",
+    "account": "Account"
+  },
+  "color": {
+    "red": "Red",
+    "blue": "Blue",
+    "black": "Black",
+    "white": "White",
+    "brown": "Brown",
+    "beige": "Beige",
+    "gray": "Gray",
+    "pink": "Pink",
+    "yellow": "Yellow",
+    "green": "Green"
+  }
+}

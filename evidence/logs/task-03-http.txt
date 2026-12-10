@@ -1,0 +1,80 @@
+$ POST /auth/login   (đăng nhập customer1@shopflow.local)
+HTTP 200
+{
+  "accessToken": "<ẩn>",
+  "tokenType": "Bearer",
+  "expiresIn": 1800
+}
+
+$ GET /orders   (không có token)
+HTTP 401
+{
+  "type": "about:blank",
+  "title": "Bạn cần đăng nhập",
+  "status": 401,
+  "detail": "Bạn cần đăng nhập",
+  "code": "UNAUTHENTICATED",
+  "correlationId": "09c9b136-cb41-490b-9c60-08277aea2efd"
+}
+
+$ GET /admin/orders   (CUSTOMER vào API quản trị)
+HTTP 403
+{
+  "type": "about:blank",
+  "title": "Bạn không có quyền thực hiện thao tác này",
+  "status": 403,
+  "detail": "Bạn không có quyền thực hiện thao tác này",
+  "code": "ACCESS_DENIED",
+  "correlationId": "e40db618-8fea-48bc-96f0-b4700936f7a0"
+}
+
+$ GET /orders   (token bị sửa)
+HTTP 401
+{
+  "type": "about:blank",
+  "title": "Bạn cần đăng nhập",
+  "status": 401,
+  "detail": "Bạn cần đăng nhập",
+  "code": "UNAUTHENTICATED",
+  "correlationId": "90ce2ece-f7d2-4c8c-a384-0284e6db7100"
+}
+
+$ GET /admin/orders?size=1   (ADMIN vào API quản trị)
+HTTP 200
+{
+  "content": [
+    {
+      "id": "01a25d09-95cf-7203-be3c-4298d427c6f7",
+      "status": "SHIPPED",
+      "subtotalVnd": 120000,
+      "discountVnd": 0,
+      "totalVnd": 120000,
+      "promoCode": null,
+      "shippingName": "Duc Vuong",
+      "shippingPhone": "+84965648754",
+      "shippingAddress": "Da Nang",
+      "locale": "vi",
+      "expiresAt": "2026-12-09T23:15:40.880621Z",
+      "cancelReason": null,
+      "createdAt": "2026-12-09T23:00:38.986957Z",
+      "updatedAt": "2026-12-10T15:48:27.096819Z",
+      "items": [
+        {
+          "variantId": "01938000-0000-7000-8003-000000000003",
+          "sku": "SF-001-L",
+          "productName": "Áo mẫu 001",
+          "quantity": 1,
+          "unitPriceVnd": 120000,
+          "lineTotalVnd": 120000
+        }
+      ]
+    }
+  ],
+  "page": 0,
+  "size": 1,
+  "totalElements": 1
+}
+
+$ GET /.well-known/jwks.json   (khóa công khai)
+HTTP 200
+

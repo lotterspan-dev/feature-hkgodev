@@ -1,0 +1,2 @@
+com.shopflow.inventory.infrastructure.batch.ExpireReservationsJobIT  tests=1 failures=0 errors=0 skipped=0  (inventory-service\target\failsafe-reports\TEST-com.shopflow.inventory.infrastructure.batch.ExpireReservationsJobIT.xml)
+  PASS  releasesExpiredActiveOnlyAndRerunIsNoop  0.791s

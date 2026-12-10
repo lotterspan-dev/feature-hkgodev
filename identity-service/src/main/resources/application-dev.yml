@@ -1,0 +1,14 @@
+# Máy lập trình: log DEBUG cho code của dự án (Detail Design 18.6). Dữ liệu mẫu (18.4) nạp bằng Flyway chỉ ở profile này.
+logging:
+  level:
+    com.shopflow: DEBUG
+
+shopflow:
+  dev-seed:
+    # Mật khẩu chung của 3 tài khoản mẫu (1 ADMIN, 2 CUSTOMER), tối thiểu 8 ký tự.
+    # Đặt trong deploy/.env, KHÔNG commit giá trị. Thiếu thì khởi động profile dev báo lỗi rõ ràng.
+    password: ${SHOPFLOW_DEV_SEED_PASSWORD:}
+
+spring:
+  flyway:
+    out-of-order: true   # V100 mẫu đã áp dụng vẫn cho phép V3, V4... của schema chạy sau

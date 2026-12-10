@@ -1,0 +1,71 @@
+spring:
+  config:
+    import: optional:classpath:application-local.yml   # cấu hình máy cá nhân, không commit
+  application:
+    name: order-service
+  messages:
+    basename: messages
+    fallback-to-system-locale: false   # thiếu bản dịch thì dùng messages.properties (vi), không theo máy
+  # Chạy bằng IDE: cần MariaDB ở localhost:3306 và biến ORDER_DB_PASSWORD.
+  datasource:
+    url: jdbc:mariadb://localhost:3306/order_db
+    username: order_svc
+    password: ${ORDER_DB_PASSWORD:}
+    hikari:
+      connection-init-sql: SET time_zone = '+00:00'   # phiên kết nối UTC (14.6)
+      transaction-isolation: TRANSACTION_READ_COMMITTED   # ADR 0004: không phụ thuộc cấu hình server
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate          # schema chỉ do Flyway tạo; Hibernate chỉ kiểm
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    locations: classpath:db/migration
+  # Kafka (14.2), KRaft cài sẵn trên máy; đổi bằng KAFKA_BOOTSTRAP_SERVERS.
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    consumer:
+      group-id: order-service
+      auto-offset-reset: earliest
+    producer:
+      acks: all
+  batch:
+    jdbc:
+      initialize-schema: never    # bảng BATCH_* do Flyway tạo (V2__spring_batch_schema.sql)
+    job:
+      enabled: false              # job chạy theo lịch (T13), không tự chạy lúc khởi động
+
+server:
+  port: 8084
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true   # /actuator/health/liveness, /actuator/health/readiness (Detail Design 18.3)
+
+# Detail Design 14.3.
+reservation:
+  ttl: 15m            # ttlSeconds gửi trong ReserveStock
+payment:
+  fake:
+    limit-vnd: 30000000
+catalog:
+  client:
+    base-url: http://localhost:8082
+    connect-timeout: 1s
+    read-timeout: 2s
+jwt:
+  issuer: https://identity.shopflow.local
+  jwks-uri: http://localhost:8081/.well-known/jwks.json
+
+# Log JSON một dòng ra stdout (18.1): ECS kèm service.name và MDC (correlationId, userId).
+logging:
+  structured:
+    format:
+      console: ecs

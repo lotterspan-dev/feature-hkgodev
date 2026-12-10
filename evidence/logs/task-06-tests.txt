@@ -1,0 +1,4 @@
+com.shopflow.catalog.api.CatalogIT  tests=3 failures=0 errors=0 skipped=0  (catalog-service\target\failsafe-reports\TEST-com.shopflow.catalog.api.CatalogIT.xml)
+  PASS  adminBuildsProductAndOrderContractReturnsLocalizedSnapshot  1.78s
+  PASS  stockProjectionIgnoresOlderVersionsAndRedeliveries  0.044s
+  PASS  writesNeedAdminAndValidationIsProblemJson  0.067s
